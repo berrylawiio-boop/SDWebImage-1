@@ -432,7 +432,7 @@ See [all tickets marked for the 5.15.0 release](https://github.com/SDWebImage/SD
 - Update the decode solution to allows CoreGraphics avoid using any UIKit method #3468
 
 #### Cache
-- Seperate the SDImageCache encode queue and IO queue to match waitStoreCache behavior #3466
+- Separate the SDImageCache encode queue and IO queue to match waitStoreCache behavior #3466
 - - Now, the encode process does not block IO queue and query disk cache faster. Previously `SDWebImageWaitStoreCache` is useless when you use transformer or cache serializer. Now you MUST pass this if you want to query disk cache inside completionBlock.
 
 #### Manager/Cache/Loader
